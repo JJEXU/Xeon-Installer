@@ -1,0 +1,220 @@
+{
+  "welcome_category_images": {
+    "OX": "ox.png",
+    "Dependencies": "dependencies.png",
+    "Scripts": "community_scripts.png"
+  },
+  "resources": [
+    {
+      "name": "ox_inventory",
+      "repo": "overextended/ox_inventory",
+      "group": "OX",
+      "description": "A complete inventory system with shops, stashes, and item handling.",
+      "image": "ox.png"
+    },
+    {
+      "name": "ox_target",
+      "repo": "overextended/ox_target",
+      "group": "OX",
+      "description": "Flexible, performant third-eye targeting for your server.",
+      "image": "ox.png"
+    },
+    {
+      "name": "ox_lib",
+      "repo": "overextended/ox",
+      "group": "OX",
+      "description": "Shared libraries and utilities from the Overextended team.",
+      "image": "ox.png"
+    },
+    {
+      "name": "ox_core",
+      "repo": "overextended/ox_core",
+      "group": "OX",
+      "description": "A modern, modular roleplay framework for FiveM.",
+      "image": "ox.png"
+    },
+    {
+      "name": "xsound",
+      "repo": "Xogy/xsound",
+      "group": "Dependencies",
+      "description": "Positional and browser-based audio support for FiveM.",
+      "image": "xsound.png"
+    },
+    {
+      "name": "screenshot-basic",
+      "repo": "citizenfx/screenshot-basic",
+      "group": "Dependencies",
+      "description": "Screenshot and upload support for FiveM resources.",
+      "image": "screenshot-basic.png"
+    },
+    {
+      "name": "screencapture",
+      "repo": "itschip/screencapture",
+      "group": "Dependencies",
+      "description": "Modern screenshot and video capture support for FiveM.",
+      "image": "screencapture.png",
+      "release_asset": "screencapture.zip"
+    },
+    {
+      "name": "kq_link",
+      "repo": "Kuzkay/kq_link",
+      "group": "Dependencies",
+      "description": "Framework integration bridge with helpful shared systems.",
+      "image": "kq_link.png",
+      "release_asset": "kq_link.zip"
+    },
+    {
+      "name": "illenium-appearance",
+      "repo": "iLLeniumStudios/illenium-appearance",
+      "group": "Scripts",
+      "description": "A full-featured appearance and character customization system for FiveM.",
+      "image": "illenium-appearance.png",
+      "release_asset": "illenium-appearance.zip"
+    },
+    {
+      "name": "g_doorlock",
+      "repo": "gravitystudioss/g_doorlock",
+      "group": "Scripts",
+      "description": "A configurable door-locking system with framework integrations.",
+      "image": "g_doorlock.png",
+      "release_asset_prefix": "g_doorlock-"
+    },
+    {
+      "name": "shattered_pause",
+      "repo": "shatteredroleplay/shattered_pause",
+      "group": "Scripts",
+      "description": "A pause-menu resource from Shattered Roleplay.",
+      "image": "shattered_pause.png"
+    },
+    {
+      "name": "mz_drugselling",
+      "repo": "kmc233/mz_drugselling",
+      "group": "Scripts",
+      "description": "A configurable street drug-selling resource.",
+      "image": "mz_drugselling.png"
+    },
+    {
+      "name": "sd-trapphone",
+      "repo": "Samuels-Development/sd-trapphone",
+      "group": "Scripts",
+      "description": "A trap-phone resource from Samuels Development.",
+      "image": "sd-trapphone.png"
+    },
+    {
+      "name": "yecoyz_duty",
+      "repo": "Yecoyz/yecoyz_duty",
+      "group": "Scripts",
+      "description": "Advanced duty manager with staff rosters and shift history.",
+      "image": "yecoyz_duty.png",
+      "release_asset": "yecoyz_duty.zip"
+    },
+    {
+      "name": "ec_multijob",
+      "repo": "TenTypeeek/EC_Multijob",
+      "group": "Scripts",
+      "description": "Multi-job management for your FiveM roleplay server.",
+      "image": "ec_multijob.png",
+      "archive_subdirectory": "ec_multijob"
+    },
+    {
+      "name": "g-welcomerewards",
+      "repo": "MrGrootx/g-welcomerewards",
+      "group": "Scripts",
+      "description": "Welcome rewards for ESX, QBCore, QBox, and standalone; requires oxmysql.",
+      "image": "g-welcomerewards.png"
+    },
+    {
+      "name": "matkez_blackmarket",
+      "repo": "MatkezZzz/matkez_blackmarket",
+      "group": "Scripts",
+      "description": "Level-based black market for QBox and ESX; requires oxmysql.",
+      "image": "matkez_blackmarket.png"
+    },
+    {
+      "name": "alx_loading",
+      "repo": "alvarilloo/alx_loading",
+      "group": "Scripts",
+      "description": "Customizable FiveM loading screen for roleplay servers.",
+      "image": "alx_loading.png",
+      "release_asset": "alx_loading.zip"
+    },
+    {
+      "name": "muhaddil-banking",
+      "repo": "Muhaddil/muhaddil-banking",
+      "group": "Scripts",
+      "description": "Banking system with accounts, cards, loans, and ESX/QB-Core support; requires ox_lib and oxmysql.",
+      "image": "muhaddil-banking.png"
+    },
+    {
+      "name": "cloud-shop",
+      "repo": "cloud-resources/cloud-shop",
+      "group": "Scripts",
+      "description": "Customizable shop system for ESX, Qbox, QBCore, and custom frameworks; requires ox_lib.",
+      "image": "cloud-shop.png",
+      "release_asset": "cloud-shop.zip"
+    },
+    {
+      "id": "xenzhe-ox-inventory",
+      "name": "ox_inventory (Xenzhe)",
+      "install_name": "ox_inventory",
+      "repo": "xenzhe/ox_inventory",
+      "group": "OX",
+      "library": "Redesigns",
+      "framework": "OX",
+      "description": "Xenzhe's OX Inventory redesign; an alternative to the standard ox_inventory resource.",
+      "image": "xenzhe-ox-inventory.png",
+      "release_asset": "ox_inventory.zip"
+    },
+    {
+      "id": "makeit-ox-target",
+      "name": "ox_target redesign",
+      "install_name": "ox_target",
+      "repo": "MakeIT-Studio/ox_target-redesign",
+      "group": "OX",
+      "library": "Redesigns",
+      "framework": "OX",
+      "description": "A redesigned ox_target interface; requires the original resource dependencies.",
+      "image": "ox-target-redesign.png",
+      "archive_subdirectory": "ox_target"
+    },
+    {
+      "id": "samuels-ox-inventory",
+      "name": "ox_inventory (Samuels)",
+      "install_name": "ox_inventory",
+      "repo": "Samuels-Development/ox_inventory",
+      "group": "OX",
+      "library": "Redesigns",
+      "framework": "OX",
+      "description": "Samuels Development's OX Inventory redesign; an alternative to the standard ox_inventory resource.",
+      "image": "samuels-ox-inventory.png",
+      "release_asset": "ox_inventory.zip"
+    },
+    {
+      "id": "frvgs-notify",
+      "name": "frvgs_notify",
+      "install_name": "esx_notify",
+      "repo": "frvgs/frvgs_notify",
+      "group": "Scripts",
+      "library": "Redesigns",
+      "framework": "ESX",
+      "description": "A redesigned ESX notification resource; replaces esx_notify.",
+      "image": "frvgs-notify.png",
+      "archive_subdirectory": "esx_notify"
+    },
+    {
+      "name": "lation_mining",
+      "repo": "IamLation/lation_mining",
+      "group": "Scripts",
+      "description": "Mining and smelting activity with progression; requires ox_lib and oxmysql.",
+      "image": "lation_mining.png",
+      "release_asset": "lation_mining.zip"
+    },
+    {
+      "name": "omes_scoreboard",
+      "repo": "OmesDev/omes_scoreboard",
+      "group": "Scripts",
+      "description": "Configurable scoreboard for ESX and QBCore servers.",
+      "image": "omes_scoreboard.png"
+    }
+  ]
+}
